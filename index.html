@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="description" content="মো: আরাফাতের ১৩৫টি MCQ ডিজিটাল OMR পরীক্ষা ও ভুল রিভিশন সিস্টেম">
+  <title>ডিজিটাল OMR পরীক্ষা কেন্দ্র — প্রস্তুতকারক: মো: আরাফাত (১৩৫ MCQ)</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root { --primary:#4f46e5; --primary-dark:#1e1b4b; --bg:#eef2ff; --card:#fff; --border:#dbeafe; --text:#0f172a; --danger:#dc2626; --warn:#d97706; --ok:#059669; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:'Noto Sans Bengali','Nirmala UI',sans-serif; line-height:1.65; }
+    header { position:sticky; top:0; z-index:30; background:linear-gradient(125deg,#0f172a,#312e81 45%,#0284c7); color:#fff; padding:13px 16px; box-shadow:0 6px 20px rgba(15,23,42,0.2); }
+    .header-inner { max-width:1040px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; }
+    .brand h1 { margin:0; font-size:19px; font-weight:800; }
+    .brand p { margin:2px 0 0; font-size:12.5px; color:#fef3c7; font-weight:600; }
+    .hud { display:flex; gap:8px; flex-wrap:wrap; }
+    .pill { background:rgba(255,255,255,0.16); border:1px solid rgba(255,255,255,0.34); padding:5px 12px; border-radius:999px; font-size:13px; font-weight:700; }
+    .pill.warn { background:rgba(220,38,38,0.28); border-color:rgba(254,202,202,0.65); color:#fff; }
+    .container { max-width:1040px; margin:18px auto 54px; padding:0 14px; }
+    .front-hero { background:linear-gradient(135deg,#1e1b4b,#4338ca 55%,#0284c7); color:#fff; border-radius:20px; padding:22px 20px; margin-bottom:16px; }
+    .hero-badge { display:inline-block; background:#f59e0b; color:#fff; font-size:12px; font-weight:800; padding:4px 12px; border-radius:999px; margin-bottom:8px; }
+    .front-hero h2 { margin:0 0 6px; font-size:22px; font-weight:800; }
+    .hero-creator { display:inline-block; background:rgba(255,255,255,0.15); border:1px solid rgba(254,243,199,0.45); color:#fef3c7; padding:6px 14px; border-radius:12px; font-size:13.5px; font-weight:700; margin-top:6px; }
+    .card { background:var(--card); border:1.5px solid var(--border); border-radius:18px; padding:20px; margin-bottom:16px; }
+    .tabs { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+    .tab-btn { border:1.5px solid #c7d2fe; background:#fff; color:var(--primary-dark); padding:9px 15px; border-radius:12px; font-weight:700; cursor:pointer; font-family:inherit; }
+    .tab-btn.active { background:linear-gradient(135deg,#4f46e5,#0284c7); color:#fff; border-color:transparent; }
+    .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(225px,1fr)); gap:14px; }
+    label { display:block; font-size:13px; font-weight:700; margin-bottom:5px; color:#334155; }
+    input,select { width:100%; padding:11px 13px; border:1.5px solid #cbd5e1; border-radius:12px; font-family:inherit; font-size:14px; background:#f8fafc; }
+    .btn { border:none; border-radius:12px; padding:10px 16px; font-family:inherit; font-size:13.5px; font-weight:700; cursor:pointer; }
+    .btn-primary { background:linear-gradient(135deg,#4f46e5,#0284c7); color:#fff; }
+    .btn-success { background:linear-gradient(135deg,#059669,#10b981); color:#fff; }
+    .btn-danger { background:linear-gradient(135deg,#b91c1c,#dc2626); color:#fff; }
+    .btn-outline { background:#fff; color:var(--primary-dark); border:1.5px solid #6366f1; }
+    .btn-sm { padding:7px 12px; font-size:12.5px; border-radius:9px; }
+    .banner-bar { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; background:#eef2ff; border:1.5px solid #c7d2fe; border-radius:14px; padding:12px 14px; margin-bottom:14px; }
+    .q-card { background:#fff; border:1.5px solid #e2e8f0; border-left:5px solid #4f46e5; border-radius:14px; padding:15px 16px; margin-bottom:12px; }
+    .q-card.repeat-alert { border-left-color:#dc2626; background:#fffafa; border-color:#fecaca; }
+    .q-card.weak-alert { border-left-color:#d97706; }
+    .q-head { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap; margin-bottom:10px; }
+    .q-title { font-weight:700; margin:0; flex:1; }
+    .flag-row { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+    .flag-badge { font-size:11.5px; font-weight:800; padding:3px 9px; border-radius:999px; }
+    .badge-repeat { background:#fee2e2; color:#991b1b; border:1px solid #f87171; }
+    .badge-wrong { background:#fef3c7; color:#92400e; border:1px solid #fbbf24; }
+    .badge-ok { background:#dcfce7; color:#065f46; border:1px solid #34d399; }
+    .opts { display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:9px; }
+    .opt-btn { text-align:left; padding:10px 13px; border:1.5px solid #cbd5e1; border-radius:11px; background:#f8fafc; cursor:pointer; font-family:inherit; font-size:14px; }
+    .opt-btn.selected { background:#e0e7ff; border-color:#4338ca; color:#1e1b4b; font-weight:700; }
+    .opt-btn.locked:not(.selected) { opacity:0.62; cursor:not-allowed; }
+    .opt-btn.correct { background:#dcfce7; border-color:#059669; color:#065f46; font-weight:800; }
+    .opt-btn.wrong { background:#fee2e2; border-color:#dc2626; color:#991b1b; font-weight:800; }
+    .review-meta { margin-top:9px; font-size:13px; font-weight:700; color:#1e293b; background:#f1f5f9; padding:7px 11px; border-radius:8px; }
+    .stats-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; margin-bottom:12px; }
+    .stat-box { border-radius:12px; padding:12px; color:#fff; font-weight:700; }
+    .stat-score { background:#4f46e5; }
+    .stat-ok { background:#059669; }
+    .stat-bad { background:#dc2626; }
+    .stat-skip { background:#0284c7; }
+    .stat-time { background:#d97706; }
+    .footer-card { text-align:center; background:#1e1b4b; color:#fef3c7; border-radius:16px; padding:14px 16px; font-size:13.5px; font-weight:700; }
+    table { width:100%; border-collapse:collapse; font-size:13.5px; }
+    th,td { border:1px solid #cbd5e1; padding:9px 10px; text-align:left; }
+    th { background:#e0e7ff; color:#1e1b4b; font-weight:800; }
+    .hidden { display:none; }
+
+    /* Read-it Mode Styles */
+    .read-toolbar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; background:#eef2ff; border:1.5px solid #c7d2fe; border-radius:14px; padding:12px 14px; margin-bottom:14px; }
+    .read-controls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .read-search { width:240px; max-width:100%; padding:9px 12px; border:1.5px solid #cbd5e1; border-radius:10px; font-family:inherit; font-size:13.5px; background:#fff; }
+    .read-item { background:#fff; border:1.5px solid #e2e8f0; border-left:5px solid #059669; border-radius:14px; padding:14px 16px; margin-bottom:11px; }
+    .read-item.repeat-alert { border-left-color:#dc2626; background:#fffafa; border-color:#fecaca; }
+    .read-q { font-weight:800; color:#0f172a; margin-bottom:8px; }
+    .read-opts { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:7px; margin-bottom:8px; }
+    .read-opt { padding:7px 10px; border-radius:9px; border:1px solid #e2e8f0; background:#f8fafc; font-size:13.5px; }
+    .read-opt.is-ans { background:#dcfce7; border-color:#059669; color:#065f46; font-weight:800; }
+    .read-ans-badge { display:inline-block; background:#ecfdf5; border:1px solid #10b981; color:#065f46; padding:4px 10px; border-radius:8px; font-size:13px; font-weight:800; }
+
+    /* Revision / Mistake Bank Styles */
+    .rev-summary { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; margin-bottom:14px; }
+    .rev-box { background:#f8fafc; border:1.5px solid #cbd5e1; border-radius:12px; padding:12px; }
+    .rev-box strong { display:block; font-size:20px; color:#1e1b4b; }
+    .rev-box.danger { background:#fef2f2; border-color:#fca5a5; }
+    .rev-box.danger strong { color:#b91c1c; }
+    .rev-box.warn { background:#fffbeb; border-color:#fcd34d; }
+    .rev-box.warn strong { color:#b45309; }
+    .rev-card { background:#fff; border:1.5px solid #e2e8f0; border-left:5px solid #d97706; border-radius:14px; padding:14px 16px; margin-bottom:12px; }
+    .rev-card.repeat { border-left-color:#dc2626; background:#fffafa; border-color:#fecaca; }
+    .rev-practice-opts { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:8px; margin-top:10px; }
+    .rev-feedback { margin-top:8px; padding:8px 11px; border-radius:9px; font-size:13px; font-weight:700; }
+    .rev-feedback.ok { background:#dcfce7; color:#065f46; }
+    .rev-feedback.bad { background:#fee2e2; color:#991b1b; }
+
+    @media print { header,.tabs,.no-print { display:none !important; } body { background:#fff; } .card,.q-card,.read-item,.rev-card { box-shadow:none; border-color:#bbb; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>ডিজিটাল OMR পরীক্ষা কেন্দ্র</h1>
+        <p>প্রস্তুতকারক: মো: আরাফাত • নোটভিত্তিক ১৩৫ MCQ + ভুল রিভিশন ব্যাংক</p>
+      </div>
+      <div class="hud">
+        <span class="pill" id="hudAnswered">উত্তর: ০</span>
+        <span class="pill warn" id="hudRepeat">বারেবার ভুল: ০</span>
+        <span class="pill" id="hudTimer">সময়: ৯০:০০</span>
+      </div>
+    </div>
+  </header>
+  <div class="container">
+    <div class="tabs no-print">
+      <button class="tab-btn active" data-tab="examTab">পরীক্ষা</button>
+      <button class="tab-btn" data-tab="revisionTab" id="revTabBtn">ভুল রিভিশন (০)</button>
+      <button class="tab-btn" data-tab="readTab">রিড-ইট মোড (পড়া)</button>
+      <button class="tab-btn" data-tab="resultTab">ফলাফল ও রিভিউ</button>
+      <button class="tab-btn" data-tab="sheetTab">রেজাল্ট শিট</button>
+      <button class="tab-btn" data-tab="setupTab">শিট লিংক ও সেটআপ</button>
+    </div>
+
+    <section id="examTab" class="card">
+      <div id="entryBox">
+        <div class="front-hero">
+          <span class="hero-badge">✦ সম্পূর্ণ নোটভিত্তিক ১৩৫ MCQ + স্মার্ট ভুল ট্র্যাকার ✦</span>
+          <h2>স্মার্ট ডিজিটাল OMR পরীক্ষা পোর্টাল</h2>
+          <div class="hero-creator">প্রস্তুতকারক: মো: আরাফাত</div>
+        </div>
+        <div class="grid-2">
+          <div><label>শিক্ষার্থীর নাম</label><input id="studentName" type="text" placeholder="যেমন: মো: রাকিব হাসান"></div>
+          <div><label>রোল / আইডি</label><input id="studentRoll" type="text" placeholder="যেমন: 101"></div>
+          <div><label>পরীক্ষার তালিকা</label><select id="setSelect"><option value="notes_125">বাংলাদেশ বিষয়াবলী — সম্পূর্ণ নোট (১৩৫ MCQ)</option></select></div>
+          <div><label>নেগেটিভ মার্কিং</label><select id="negSelect"><option value="0.5">আছে (-০.৫০)</option><option value="0.25">আছে (-০.২৫)</option><option value="0">নেই (০.০০)</option></select></div>
+        </div>
+        <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn btn-primary" id="startBtn">পরীক্ষা শুরু করুন</button>
+          <button class="btn btn-outline hidden" id="resumeBtn">চলমান পরীক্ষা খুলুন</button>
+          <button class="btn btn-danger hidden" id="startMistakeExamBtn">শুধু ভুল প্রশ্ন দিয়ে মিনি-টেস্ট</button>
+        </div>
+      </div>
+      <div id="quizBox" class="hidden">
+        <div class="banner-bar">
+          <strong id="activeStudentInfo"></strong>
+          <div style="display:flex;gap:8px;flex-wrap:wrap" class="no-print">
+            <button class="btn btn-outline" id="changeSetBtn">অন্য পরীক্ষা নিন</button>
+            <button class="btn btn-success" id="submitBtn">পরীক্ষা জমা দিন</button>
+          </div>
+        </div>
+        <div id="questionsContainer"></div>
+        <div style="margin-top:14px;text-align:right" class="no-print"><button class="btn btn-success" id="submitBtnBottom">পরীক্ষা জমা দিন</button></div>
+      </div>
+    </section>
+
+    <section id="revisionTab" class="card hidden">
+      <div class="read-toolbar no-print">
+        <div>
+          <h2 style="margin:0;font-size:19px;">ভুল রিভিশন ব্যাংক (বারেবার ভুল চিহ্নিতকরণ)</h2>
+          <small style="color:#475569;font-weight:700;">যে প্রশ্নগুলো একাধিকবার ভুল হয়েছে সেগুলো স্বয়ংক্রিয়ভাবে লাল সতর্কতায় সেভ থাকে</small>
+        </div>
+        <div class="read-controls">
+          <select id="revFilterSelect" style="width:auto;padding:8px 12px;">
+            <option value="all">সব ভুল প্রশ্ন</option>
+            <option value="repeat">শুধু বারেবার ভুল (২+ বার)</option>
+            <option value="once">১ বার ভুল</option>
+          </select>
+          <button class="btn btn-danger btn-sm" id="revMiniTestBtn">ভুলগুলোর মিনি-টেস্ট</button>
+          <button class="btn btn-outline btn-sm" id="clearMistakesBtn">ভুল হিস্ট্রি মুছুন</button>
+        </div>
+      </div>
+      <div class="rev-summary" id="revSummary"></div>
+      <div id="revisionContainer"></div>
+    </section>
+
+    <section id="readTab" class="card hidden">
+      <div class="read-toolbar no-print">
+        <div>
+          <h2 style="margin:0;font-size:19px;">রিড-ইট মোড (প্রশ্ন ও উত্তর একসাথে পড়া)</h2>
+          <small id="readCountLabel" style="color:#475569;font-weight:700;">মোট ১৩৫টি প্রশ্ন</small>
+        </div>
+        <div class="read-controls">
+          <input id="readSearch" class="read-search" type="search" placeholder="প্রশ্ন বা উত্তর খুঁজুন...">
+          <select id="readFilterSelect" style="width:auto;padding:8px 12px;">
+            <option value="all">সব প্রশ্ন</option>
+            <option value="repeat">শুধু বারেবার ভুল</option>
+            <option value="wrong">সব ভুল হওয়া প্রশ্ন</option>
+          </select>
+          <button class="btn btn-outline" id="toggleAnsHighlightBtn">উত্তর হাইলাইট: চালু</button>
+          <button class="btn btn-outline" onclick="window.print()">প্রিন্ট / PDF</button>
+        </div>
+      </div>
+      <div id="readContainer"></div>
+    </section>
+
+    <section id="resultTab" class="card hidden">
+      <h2 style="margin-top:0">ফলাফল সারাংশ</h2>
+      <div id="resultSummary">এখনো কোনো পরীক্ষা জমা দেওয়া হয়নি।</div>
+      <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap" class="no-print">
+        <button class="btn btn-outline" onclick="window.print()">প্রিন্ট / PDF</button>
+        <button class="btn btn-danger" id="resultMistakeTestBtn">এই পরীক্ষার ভুলগুলো প্র্যাকটিস করুন</button>
+      </div>
+      <div id="reviewContainer" style="margin-top:16px"></div>
+    </section>
+
+    <section id="sheetTab" class="card hidden">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px">
+        <h2 style="margin:0">সকল শিক্ষার্থীর রেজাল্ট শিট</h2>
+        <div style="display:flex;gap:8px;flex-wrap:wrap" class="no-print">
+          <button class="btn btn-outline" id="exportCsvBtn">Excel/CSV ডাউনলোড</button>
+          <button class="btn btn-outline" onclick="window.print()">প্রিন্ট শিট</button>
+        </div>
+      </div>
+      <div style="overflow-x:auto">
+        <table>
+          <thead><tr><th>ক্রম</th><th>নাম</th><th>রোল</th><th>পরীক্ষা</th><th>স্কোর</th><th>সঠিক</th><th>ভুল</th><th>স্কিপ</th><th>সময়</th></tr></thead>
+          <tbody id="sheetBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="setupTab" class="card hidden">
+      <h2 style="margin-top:0">Google Sheets ওয়েবহুক ও সেটআপ</h2>
+      <label>Google Apps Script Web App URL (ঐচ্ছিক)</label>
+      <input id="webhookUrl" type="url" placeholder="https://script.google.com/macros/s/.../exec">
+      <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn btn-primary" id="saveWebhookBtn">URL সেভ করুন</button>
+        <button class="btn btn-outline" id="resetLocalBtn">লোকাল লক/ডেটা রিসেট</button>
+      </div>
+    </section>
+    <div class="footer-card">প্রস্তুতকারক: মো: আরাফাত • ডিজিটাল OMR পরীক্ষা কেন্দ্র</div>
+  </div>
+
+  <script>
+    const TOTAL_SECONDS = 5400;
+    const BN_DIGITS={'0':'০','1':'১','2':'২','3':'৩','4':'৪','5':'৫','6':'৬','7':'৭','8':'৮','9':'৯'};
+    const toBn=(v)=>String(v).replace(/[0-9]/g,d=>BN_DIGITS[d]);
+    const formatMinSec=(s)=>{const n=Math.max(0,Number(s)||0);return `${toBn(Math.floor(n/60))} মিনিট ${toBn(n%60)} সেকেন্ড`;};
+    const NOTES_ITEMS=[["FCDI-এর পূর্ণরূপ কী?", ["Flood Control, Drainage and Irrigation Project", "Flood Control, Development and Irrigation Project", "Flood Channel, Drainage and Irrigation Project", "Flood Control, Drainage and Industry Project"], 0], ["FCDI (বন্যা নিয়ন্ত্রণ, নিষ্কাশন ও সেচ প্রকল্প) কত সালে গৃহীত হয়?", ["১৯৬০", "১৯৬২", "১৯৬৪", "১৯৬৮"], 2], ["G-K প্রজেক্টের পূর্ণনাম কী?", ["গঙ্গা–কপোতাক্ষ সেচ প্রকল্প", "গঙ্গা–কর্ণফুলী সেচ প্রকল্প", "গোমতী–কপোতাক্ষ সেচ প্রকল্প", "গঙ্গা–কালনী সেচ প্রকল্প"], 0], ["বাংলাদেশের প্রথম সেচ প্রকল্প কোনটি?", ["তিস্তা বাঁধ প্রকল্প", "DND প্রকল্প", "G-K প্রজেক্ট (গঙ্গা–কপোতাক্ষ)", "উপকূলীয় বেড়িবাঁধ প্রকল্প"], 2], ["DND প্রকল্প কোন কোন এলাকা নিয়ে গঠিত?", ["ঢাকা–নারায়ণগঞ্জ–ডেমরা", "ঢাকা–নরসিংদী–ডেমরা", "ঢাকা–নারায়ণগঞ্জ–দোহার", "দিনাজপুর–নীলফামারী–ডেমরা"], 0], ["উপকূলীয় বেড়িবাঁধ প্রকল্প কয়টি জেলায় বিস্তৃত?", ["১২টি", "১৪টি", "১৬টি", "১৮টি"], 1], ["তিস্তা বাঁধ প্রকল্প কোন কোন জেলায় অবস্থিত?", ["রংপুর, লালমনিরহাট, নীলফামারী", "দিনাজপুর, রংপুর, কুড়িগ্রাম", "বগুড়া, লালমনিরহাট, গাইবান্ধা", "নীলফামারী, পঞ্চগড়, ঠাকুরগাঁও"], 0], ["বাংলাদেশের বৃহত্তম সেচ প্রকল্প কোনটি?", ["G-K প্রজেক্ট", "DND প্রকল্প", "তিস্তা বাঁধ প্রকল্প", "উপকূলীয় বেড়িবাঁধ প্রকল্প"], 2], ["FCDI প্রকল্পের কারণে কোন দুটি বিল/জলাভূমি ক্ষতিগ্রস্ত হচ্ছে?", ["চলনবিল ও বিল ডাকাতিয়া", "টাঙ্গুয়ার হাওর ও হাকালুকি", "আড়িয়াল বিল ও চলনবিল", "বিল ডাকাতিয়া ও বাইক্কা বিল"], 0], ["ঘূর্ণিঝড় কেন সৃষ্টি হয়?", ["বঙ্গোপসাগরে নিম্নচাপ সৃষ্টির ফলে", "বঙ্গোপসাগরে উচ্চচাপ সৃষ্টির ফলে", "ভূমিকম্পের ফলে", "অতিবৃষ্টির ফলে"], 0], ["বাংলাদেশে কোন জেলায় ঘূর্ণিঝড় সবচেয়ে বেশি হয়?", ["কক্সবাজার", "ভোলা", "পটুয়াখালী", "সাতক্ষীরা"], 1], ["ঘূর্ণিঝড় 'সিডর' কবে আঘাত হানে?", ["১৫ নভেম্বর ২০০৭", "২৫ মে ২০০৯", "১৫ নভেম্বর ২০০৯", "২০ মে ২০০৭"], 0], ["'সিডর' শব্দের অর্থ কী?", ["চোখ", "ঝড়", "পানি", "আগুন"], 0], ["'সিডর' কোন ভাষার শব্দ?", ["সিংহলি", "বাংলা", "বার্মিজ", "মালয়"], 0], ["বাংলাদেশে পানিতে আর্সেনিকের অনুমোদিত মাত্রা কত?", ["০.০১ mg/L", "০.০৫ mg/L", "০.১০ mg/L", "০.৫০ mg/L"], 1], ["WHO-এর মতে পানিতে আর্সেনিকের অনুমোদিত মাত্রা কত?", ["০.০০৫ mg/L", "০.০১ mg/L", "০.০৫ mg/L", "০.১০ mg/L"], 1], ["বাংলাদেশকে কয়টি ভূমিকম্প বলয়ে (জোনে) ভাগ করা হয়েছে?", ["২টি", "৩টি (বলয় ১, ২, ৩)", "৪টি", "৫টি"], 1], ["বাংলাদেশ কোন কোন ভূমিকম্প প্লেটের মাঝামাঝি অবস্থিত?", ["ইউরেশিয়ান, ইন্ডিয়ান ও বার্মা প্লেট", "আফ্রিকান, ইন্ডিয়ান ও বার্মা প্লেট", "প্যাসিফিক, ইউরেশিয়ান ও ইন্ডিয়ান প্লেট", "ইন্ডিয়ান, আরবীয় ও বার্মা প্লেট"], 0], ["দেশের একমাত্র ভূমিকম্প রেকর্ড কেন্দ্র কোথায় অবস্থিত?", ["ঢাকা", "চট্টগ্রাম", "সিলেট", "কক্সবাজার"], 1], ["চট্টগ্রামের ভূমিকম্প রেকর্ড কেন্দ্র কত সালে স্থাপিত হয়?", ["১৯৫০", "১৯৫৪", "১৯৬৪", "১৯৭২"], 1], ["বাংলাদেশে ভূমিকম্প সবচেয়ে বেশি হয় কোন অঞ্চলে?", ["ঢাকা", "চট্টগ্রাম", "সিলেট", "রংপুর"], 2], ["ভূমিকম্পের ক্ষেত্রে বাংলাদেশের সবচেয়ে বেশি ঝুঁকিপূর্ণ অঞ্চল কোনটি?", ["উত্তর ও উত্তর-পূর্ব অঞ্চল", "দক্ষিণ ও দক্ষিণ-পূর্ব অঞ্চল", "পশ্চিম ও উত্তর-পশ্চিম অঞ্চল", "মধ্যাঞ্চল"], 0], ["বাংলাদেশের মোট আন্তর্জাতিক (আন্তঃসীমান্ত) নদীর সংখ্যা কয়টি?", ["৫৪টি", "৫৫টি", "৫৬টি", "৫৭টি"], 3], ["বাংলাদেশ ও ভারতের মধ্যে আন্তর্জাতিক নদীর সংখ্যা কয়টি?", ["৫১টি", "৫৩টি", "৫৪টি", "৫৭টি"], 2], ["বাংলাদেশ ও মিয়ানমারের মধ্যে আন্তর্জাতিক নদীর সংখ্যা কয়টি?", ["২টি", "৩টি", "৪টি", "৫টি"], 1], ["বাংলাদেশ–মিয়ানমার সীমান্তের ৩টি আন্তর্জাতিক নদী কী কী?", ["সাঙ্গু, নাফ ও মাতামুহুরী", "হালদা, নাফ ও কর্ণফুলী", "সাঙ্গু, হালদা ও মাতামুহুরী", "আত্রাই, পুনর্ভবা ও নাফ"], 0], ["বাংলাদেশ থেকে ভারতে গিয়ে পুনরায় বাংলাদেশে প্রবেশ করেছে এমন নদী কয়টি?", ["৩টি / ৫টি", "২টি", "৭টি", "১০টি"], 0], ["যৌথ নদী কমিশন (Joint Rivers Commission) কত সালে গঠিত হয়?", ["১৯৭১", "১৯৭২", "১৯৭৪", "১৯৭৫"], 1], ["বাংলাদেশ–মিয়ানমারের সর্বদক্ষিণ সীমান্তে অবস্থিত নদী কোনটি?", ["সাঙ্গু", "মাতামুহুরী", "নাফ", "হালদা"], 2], ["নাফ নদীর দৈর্ঘ্য কত কিলোমিটার?", ["৪৬ কিমি", "৫৬ কিমি", "৬৬ কিমি", "৭৬ কিমি"], 1], ["নদী ভাঙনে সর্বস্বান্ত জনগণকে কী বলা হয়?", ["নদী পয়স্তি", "নদী সিকস্তি", "নদীমাতৃক", "ভাঙনকবলিত"], 1], ["নদীতে চর জাগলে সেখানে যারা চাষাবাদ করে তাদের কী বলা হয়?", ["নদী সিকস্তি", "নদী পয়স্তি", "চরাঞ্চলবাসী", "মাঝি"], 1], ["পদ্মা ও যমুনা নদী কোথায় মিলিত হয়েছে?", ["ভৈরব বাজার", "চিলমারী, কুড়িগ্রাম", "দৌলতদিয়া, গোয়ালন্দ", "আজমেরীগঞ্জ"], 2], ["দৌলতদিয়া/গোয়ালন্দে পদ্মা ও যমুনার মিলিত প্রবাহ কী নামে পরিচিত?", ["পদ্মা", "যমুনা", "মেঘনা", "ধলেশ্বরী"], 0], ["তিস্তা ও ব্রহ্মপুত্র নদী কোথায় মিলিত হয়েছে?", ["গোয়ালন্দ", "চিলমারী, কুড়িগ্রাম", "ভৈরব বাজার", "আজমেরীগঞ্জ"], 1], ["চিলমারীতে তিস্তা ও ব্রহ্মপুত্রের মিলিত প্রবাহ কী নামে পরিচিত?", ["তিস্তা", "ব্রহ্মপুত্র", "যমুনা", "পদ্মা"], 1], ["মেঘনা ও পুরাতন ব্রহ্মপুত্র কোথায় মিলিত হয়েছে?", ["ভৈরব বাজার", "গোয়ালন্দ", "চিলমারী", "আজমেরীগঞ্জ"], 0], ["সুরমা ও কুশিয়ারা নদী কোথায় মিলিত হয়ে কালনী নাম ধারণ করেছে?", ["ভৈরব বাজার", "আজমেরীগঞ্জ", "সুনামগঞ্জ", "গোয়ালন্দ"], 1], ["বাংলাদেশের একমাত্র প্রাকৃতিক মৎস্য প্রজনন কেন্দ্র কোন নদী?", ["কর্ণফুলী", "হালদা নদী (খাগড়াছড়ি)", "সাঙ্গু", "মাতামুহুরী"], 1], ["বাংলাদেশেই উৎপত্তি এবং বাংলাদেশেই সমাপ্ত এমন নদী কোন দুটি?", ["সাঙ্গু ও হালদা", "নাফ ও সাঙ্গু", "পদ্মা ও মেঘনা", "সুরমা ও কুশিয়ারা"], 0], ["'চট্টগ্রামের দুঃখ' বলা হয় কোন নদীকে?", ["কর্ণফুলী", "গোমতী", "চাকতাই", "চেঙ্গী"], 2], ["'কুমিল্লার দুঃখ' বলা হয় কোন নদীকে?", ["চাকতাই", "গোমতী", "চেঙ্গী", "হালদা"], 1], ["'খাগড়াছড়ির দুঃখ' বলা হয় কোন নদীকে?", ["চেঙ্গী", "গোমতী", "চাকতাই", "সাঙ্গু"], 0], ["তাজিংডং (বিজয়)-এর উচ্চতা কত মিটার?", ["১২৩০ মিটার", "১২৩১ মিটার", "১২৮০ মিটার", "১৩৩০ মিটার"], 1], ["তাজিংডং (বিজয়) কোন জেলা ও উপজেলায় অবস্থিত?", ["রুমা, বান্দরবান", "বাঘাইছড়ি, রাঙ্গামাটি", "থানচি, বান্দরবান", "দীঘিনালা, খাগড়াছড়ি"], 0], ["কেওক্রাডং-এর উচ্চতা কত মিটার?", ["১২৩০ মিটার", "১২৩১ মিটার", "১১৩০ মিটার", "১৩০০ মিটার"], 0], ["কেওক্রাডং বাংলাদেশের কততম সর্বোচ্চ পর্বতশৃঙ্গ?", ["১ম", "২য়", "৩য়", "৪র্থ"], 1], ["সাজেক ভ্যালি কোন জেলায় অবস্থিত?", ["খাগড়াছড়ি", "রাঙ্গামাটি", "বান্দরবান", "সিলেট"], 1], ["'রাঙ্গামাটির ছাদ' বলা হয় কাকে?", ["তাজিংডং", "সাজেক ভ্যালি", "কেওক্রাডং", "আলুটিলা"], 1], ["গারো পাহাড় কোন কোন জেলায় অবস্থিত?", ["ময়মনসিংহ ও শেরপুর", "সিলেট ও সুনামগঞ্জ", "নেত্রকোনা ও কুড়িগ্রাম", "বান্দরবান ও রাঙ্গামাটি"], 0], ["বাংলাদেশের সবচেয়ে উঁচু পাহাড় কোনটি?", ["চিম্বুক পাহাড়", "গারো পাহাড়", "চন্দ্রনাথ পাহাড়", "কালাপাহাড়"], 1], ["চন্দ্রনাথ পাহাড় কোথায় অবস্থিত?", ["সীতাকুণ্ড", "রাঙ্গামাটি", "মৌলভীবাজার", "খাগড়াছড়ি"], 0], ["চিম্বুক পাহাড়কে কী নামে ডাকা হয়?", ["রাঙ্গামাটির ছাদ", "কালাপাহাড়", "পাহাড়ের রানী", "বাংলার দার্জিলিং"], 2], ["চিম্বুক পাহাড় কোন জেলায় অবস্থিত?", ["রাঙ্গামাটি", "বান্দরবান", "খাগড়াছড়ি", "সিলেট"], 1], ["'বাংলার দার্জিলিং' হিসেবে খ্যাত কোন পাহাড়/এলাকা?", ["চিম্বুক পাহাড়", "সাজেক ভ্যালি", "জয়ন্তিকা", "আলুটিলা"], 0], ["জয়ন্তিকা পাহাড় কোন জেলায় অবস্থিত?", ["সিলেট", "মৌলভীবাজার", "হবিগঞ্জ", "চট্টগ্রাম"], 0], ["কালাপাহাড় কোন জেলায় অবস্থিত?", ["সিলেট", "মৌলভীবাজার", "বান্দরবান", "রাঙ্গামাটি"], 1], ["আলুটিলা কোন জেলায় অবস্থিত?", ["রাঙ্গামাটি", "বান্দরবান", "খাগড়াছড়ি", "চট্টগ্রাম"], 2], ["দিনাজপুর সমুদ্রপৃষ্ঠ থেকে কত মিটার উঁচুতে অবস্থিত?", ["২৭.৫০ মিটার", "৩৭.৫০ মিটার", "৪৭.৫০ মিটার", "৫৭.৫০ মিটার"], 1], ["মাধবকুণ্ড ইকোপার্ক কোথায় অবস্থিত?", ["বড়লেখা, মৌলভীবাজার", "নালিতাবাড়ী, শেরপুর", "টিলাগড়, সিলেট", "কমলগঞ্জ, মৌলভীবাজার"], 0], ["মধুটিলা ইকোপার্ক কোথায় অবস্থিত?", ["বড়লেখা, মৌলভীবাজার", "নালিতাবাড়ী, শেরপুর", "সিলেট", "হবিগঞ্জ"], 1], ["টিলাগড় ইকোপার্ক কোন জেলায় অবস্থিত?", ["মৌলভীবাজার", "সিলেট", "শেরপুর", "হবিগঞ্জ"], 1], ["বড়শীজোড়া ইকোপার্ক কোথায় অবস্থিত?", ["সিলেট", "মৌলভীবাজার", "শেরপুর", "দিনাজপুর"], 1], ["সাতছড়ি জাতীয় উদ্যান কোন জেলায় অবস্থিত?", ["মৌলভীবাজার", "হবিগঞ্জ", "সিলেট", "গাজীপুর"], 1], ["ভাওয়াল জাতীয় উদ্যান কোথায় ও কত সালে স্থাপিত হয়?", ["গাজীপুর (১৯৮২)", "হবিগঞ্জ (১৯৮৫)", "মৌলভীবাজার (১৯৯৬)", "সিলেট (১৯৭৯)"], 0], ["লাউয়াছড়া জাতীয় উদ্যান কোন জেলায় অবস্থিত?", ["সিলেট", "হবিগঞ্জ", "মৌলভীবাজার", "বান্দরবান"], 2], ["রামসাগর দিঘি কোন জেলায় অবস্থিত?", ["নওগাঁ", "দিনাজপুর", "বগুড়া", "রাজশাহী"], 1], ["রামসাগর দিঘির খননকারী কে?", ["জমিদার নরেন্দ্র নারায়ণ", "রাজা রামনাথ", "মহারাজ নৃপেন্দ্র", "জমিদার যোগেন্দ্র"], 1], ["বলধা গার্ডেনের প্রতিষ্ঠাতা কে ও প্রতিষ্ঠার সাল কত?", ["রাজা রামনাথ (১৯০৫)", "জমিদার নরেন্দ্র নারায়ণ (১৯০৯)", "জমিদার নরেন্দ্র নারায়ণ (১৯১৯)", "রাজা হরেন্দ্র (১৯১২)"], 1], ["চর কুকরি মুকরি বন্যপ্রাণী অভয়ারণ্য কোন জেলায় অবস্থিত?", ["পটুয়াখালী", "ভোলা", "বরগুনা", "নোয়াখালী"], 1], ["নিঝুম দ্বীপ কোন ধরনের এলাকা?", ["সামুদ্রিক সংরক্ষিত এলাকা", "ইকোপার্ক", "প্রতিবেশ সংকটাপন্ন এলাকা", "সোয়াম্প ফরেস্ট"], 0], ["মেধাকচ্ছপিয়া জাতীয় উদ্যান কোথায় অবস্থিত?", ["সিলেট", "কক্সবাজার", "নওগাঁ", "মৌলভীবাজার"], 1], ["খাদিমনগর জাতীয় উদ্যান কোথায় অবস্থিত?", ["কক্সবাজার", "সিলেট", "হবিগঞ্জ", "মৌলভীবাজার"], 1], ["আলতাদীঘি জাতীয় উদ্যান কোন জেলায় অবস্থিত?", ["দিনাজপুর", "নওগাঁ", "বগুড়া", "জয়পুরহাট"], 1], ["মুড়াইছড়ি ইকোপার্ক কোথায় অবস্থিত?", ["বড়লেখা, মৌলভীবাজার", "নালিতাবাড়ী, শেরপুর", "সিলেট", "হবিগঞ্জ"], 0], ["বাংলাদেশে জলপ্রপাত আছে শুধুমাত্র কোন দুটি জেলায়?", ["সিলেট ও হবিগঞ্জ", "মৌলভীবাজার ও বান্দরবান", "রাঙ্গামাটি ও বান্দরবান", "চট্টগ্রাম ও কক্সবাজার"], 1], ["বগালেক ও প্রান্তিকলেক কোন জেলায় অবস্থিত?", ["রাঙ্গামাটি", "বান্দরবান", "খাগড়াছড়ি", "মৌলভীবাজার"], 1], ["হামহাম জলপ্রপাত কোথায় অবস্থিত?", ["বড়লেখা, মৌলভীবাজার", "কমলগঞ্জ, মৌলভীবাজার", "মিলনছড়ি, বান্দরবান", "রুমা, বান্দরবান"], 1], ["শৈলপ্রপাত (মিলনছড়ি) কোথায় অবস্থিত?", ["বান্দরবান", "রাঙ্গামাটি", "মৌলভীবাজার", "খাগড়াছড়ি"], 0], ["বাংলাদেশের জলবায়ু কোন ধরনের?", ["ক্রান্তীয় মৌসুমী / সমভাবাপন্ন", "নিরক্ষীয়", "মরু জলবায়ু", "ভূমধ্যসাগরীয়"], 0], ["বাংলাদেশের বার্ষিক গড় বৃষ্টিপাত কত সেন্টিমিটার?", ["১৫০ সেমি", "১৮০ সেমি", "২০৩ সেমি", "২৫০ সেমি"], 2], ["বাংলাদেশের সবচেয়ে বেশি বৃষ্টিপাত হয় কোথায়?", ["শ্রীমঙ্গল, সিলেট", "লালাখাল, সিলেট", "লালপুর, নাটোর", "টেকনাফ, কক্সবাজার"], 1], ["বাংলাদেশের সবচেয়ে কম বৃষ্টিপাত হয় কোথায়?", ["লালপুর, নাটোর", "শ্রীমঙ্গল, সিলেট", "রাজশাহী", "লালাখাল, সিলেট"], 0], ["বাংলাদেশের উষ্ণতম স্থান কোনটি?", ["লালপুর, নাটোর", "শ্রীমঙ্গল, সিলেট", "রাজশাহী", "যশোর"], 0], ["বাংলাদেশের শীতলতম স্থান কোনটি?", ["লালপুর, নাটোর", "শ্রীমঙ্গল / সিলেট", "তেঁতুলিয়া", "দিনাজপুর"], 1], ["বাংলাদেশের শীতলতম মাস কোনটি?", ["ডিসেম্বর", "জানুয়ারি", "ফেব্রুয়ারি", "নভেম্বর"], 1], ["বাংলাদেশের উষ্ণতম মাস কোনটি?", ["মার্চ", "এপ্রিল", "মে", "জুন"], 1], ["কালবৈশাখী ঝড় কোন ঋতুতে হয়?", ["বর্ষা ঋতুতে", "প্রাক-মৌসুমী বায়ু ঋতুতে", "শীত ঋতুতে", "শরৎ ঋতুতে"], 1], ["বাংলাদেশে মোট কয়টি প্রাকৃতিক দুর্যোগ চিহ্নিত করা হয়েছে?", ["১০টি", "১১টি", "১৩টি", "১৫টি"], 2], ["বজ্রপাতকে কবে প্রাকৃতিক দুর্যোগ হিসেবে ঘোষণা করা হয়?", ["২০১৪", "২০১৫", "২০১৬", "২০১৭"], 2], ["বাংলাদেশে সবচেয়ে বেশি বজ্রপাত হয় কোন জেলায়?", ["সিলেট", "সুনামগঞ্জ", "হবিগঞ্জ", "মৌলভীবাজার"], 1], ["বাংলাদেশে ভয়াবহ বন্যা হয়েছিল ১৯৮৮ ও ১৯৯৮ সালে; এতে যথাক্রমে দেশের কত শতাংশ এলাকা প্লাবিত হয়েছিল?", ["৫৫% ও ৬০%", "৬১% ও ৬৮%", "৬৫% ও ৭২%", "৭০% ও ৭৫%"], 1], ["আকস্মিক বন্যা সাধারণত কোথায় হয়?", ["সমুদ্রে", "পাহাড়ে", "সমতলে", "উপকূলে"], 1], ["জলোচ্ছ্বাসজনিত বন্যা কোথায় সৃষ্টি হয়?", ["পাহাড়ে", "সমুদ্রে", "হাওরে", "নদীতে"], 1], ["BSTI-এর পূর্ণরূপ কী?", ["Bangladesh Standards and Testing Institution", "Bangladesh Science and Technology Institution", "Bangladesh Standards and Trade Institute", "Bangladesh Safety and Testing Institution"], 0], ["BSTI কত সালে প্রতিষ্ঠিত হয়?", ["১৯৭৫", "১৯৮০", "১৯৮৫", "১৯৯০"], 2], ["BSTI-এর প্রধান কাজ কী?", ["শিল্পকারখানা স্থাপন", "পণ্যমান নির্ধারণ", "ঋণ প্রদান", "রপ্তানি শুল্ক আদায়"], 1], ["BCIC-এর পূর্ণরূপ কী?", ["Bangladesh Chemical Industries Corporation", "Bangladesh Commerce and Industry Corporation", "Bangladesh Chemical Investment Council", "Bangladesh Cotton Industries Corporation"], 0], ["BCIC কোন মন্ত্রণালয়ের অধীন?", ["বাণিজ্য মন্ত্রণালয়", "শিল্প মন্ত্রণালয়", "অর্থ মন্ত্রণালয়", "পরিকল্পনা মন্ত্রণালয়"], 1], ["GPS-এর পূর্ণরূপ কী?", ["Generalized System of Preferences", "Global Preference System", "General Security Protocol", "Generalized Support Program"], 0], ["বাংলাদেশকে GSP+ সুবিধা কোন জোট দেয়?", ["USA", "EU (ইউরোপীয় ইউনিয়ন)", "SAARC", "ASEAN"], 1], ["USA বাংলাদেশকে কত সাল থেকে GSP সুবিধা দিচ্ছিল এবং কত সালে তা বন্ধ করে?", ["১৯৭৬ থেকে, ২০১৩ সালে বন্ধ", "১৯৭২ থেকে, ২০১২ সালে বন্ধ", "১৯৮০ থেকে, ২০১৫ সালে বন্ধ", "১৯৯০ থেকে, ২০১৪ সালে বন্ধ"], 0], ["Alliance (২০১৩) কী ধরনের সংগঠন?", ["USA-এর গার্মেন্টস ভিত্তিক সংগঠন", "EU-এর ব্যাংকিং জোট", "জাতিসংঘের পরিবেশ সংস্থা", "বিশ্বব্যাংকের প্রকল্প"], 0], ["ক্রান্তীয় চিরহরিৎ বন কোন কোন জেলায় অবস্থিত?", ["চট্টগ্রাম, সিলেট, হবিগঞ্জ, মৌলভীবাজার", "ময়মনসিংহ, টাঙ্গাইল, গাজীপুর", "খুলনা, সাতক্ষীরা, বাগেরহাট", "রংপুর, দিনাজপুর, বগুড়া"], 0], ["রেলের স্লিপার তৈরিতে কোন গাছ ব্যবহৃত হয়?", ["জারুল ও গর্জন", "গেওয়া", "ধুন্দল", "চাপালিশ"], 0], ["নৌকা তৈরিতে কোন গাছ ব্যবহৃত হয়?", ["বৈলাম", "চাপালিশ", "গেওয়া", "ধুন্দল"], 1], ["কোন গাছের উচ্চতা প্রায় ১০০ মিটার পর্যন্ত হয়?", ["সুন্দরী", "বৈলাম", "সেগুন", "গামার"], 1], ["ক্রান্তীয় পতনশীল বন (মধুপুর ও ভাওয়ালগড়) কোন কোন জেলায় বিস্তৃত?", ["ময়মনসিংহ, টাঙ্গাইল, গাজীপুর ও লালমাই", "সিলেট, হবিগঞ্জ, মৌলভীবাজার", "খুলনা, বাগেরহাট, সাতক্ষীরা", "কক্সবাজার ও বান্দরবান"], 0], ["রংপুর ও দিনাজপুরের পতনশীল বনভূমি কোন অঞ্চলের অন্তর্গত?", ["মধুপুরগড়", "বরেন্দ্রভূমি", "লালমাই পাহাড়", "সুন্দরবন"], 1], ["সুন্দরবনের মোট আয়তন কত বর্গকিলোমিটার?", ["৬০১৭ বর্গ কিমি", "৮০০০ বর্গ কিমি", "১০০০০ বর্গ কিমি", "১২০০০ বর্গ কিমি"], 2], ["সুন্দরবনের বাংলাদেশ অংশের আয়তন কত?", ["৬০১৭ বর্গ কিমি (৬২% / ২৮০০ বর্গমাইল)", "৫০১৭ বর্গ কিমি (৫২%)", "৭০১৭ বর্গ কিমি (৭২%)", "৪৫০০ বর্গ কিমি (৪৫%)"], 0], ["সুন্দরবন বাংলাদেশের কয়টি জেলায় বিস্তৃত?", ["৩টি", "৪টি", "৫টি", "৬টি"], 2], ["নিচের কোনটি সুন্দরবন বিস্তৃত জেলা নয়?", ["সাতক্ষীরা ও বাগেরহাট", "খুলনা ও বরগুনা", "পটুয়াখালী", "ভোলা"], 3], ["'বাংলাদেশের ফুসফুস' বলা হয় কাকে?", ["রাতারগুল", "সুন্দরবন", "লাউয়াছড়া", "ভাওয়ালগড়"], 1], ["সুন্দরবনের পূর্বে কোন কোন নদী অবস্থিত?", ["বলেশ্বর ও পশুর নদী", "রায়মঙ্গল ও হাড়িয়াভাঙ্গা", "সুরমা ও কুশিয়ারা", "হালদা ও সাঙ্গু"], 0], ["সুন্দরবনের পশ্চিমে কোন নদীগুলো অবস্থিত?", ["বলেশ্বর ও পশুর", "রায়মঙ্গল ও হাড়িয়াভাঙ্গা", "পদ্মা ও মেঘনা", "কর্ণফুলী ও সাঙ্গু"], 1], ["সুন্দরবনের কোন গাছ থেকে নিউজপ্রিন্ট ও দিয়াশলাই তৈরি হয়?", ["সুন্দরী", "গেওয়া", "ধুন্দল", "গোলপাতা"], 1], ["সুন্দরবনের কোন গাছ থেকে পেন্সিল তৈরি হয়?", ["গেওয়া", "ধুন্দল", "সুন্দরী", "কেওড়া"], 1], ["সুন্দরী গাছ প্রধানত কী তৈরিতে ব্যবহৃত হয়?", ["খুঁটি", "পেন্সিল", "নিউজপ্রিন্ট", "দিয়াশলাই"], 0], ["সুন্দরবনের গোলপাতাকে বৈজ্ঞানিকভাবে কী বলা হয়?", ["নিপা পাম", "ম্যাংগ্রোভ", "হেনা", "ক্যাকটাস"], 0], ["হিরণ পয়েন্ট, কটকা ও দুবলার চর কোথায় অবস্থিত?", ["কক্সবাজার", "সুন্দরবন", "সেন্টমার্টিন", "নিঝুম দ্বীপ"], 1], ["এলিফ্যান্ট পয়েন্ট কোথায় অবস্থিত?", ["সুন্দরবন", "কক্সবাজার", "বান্দরবান", "রাঙ্গামাটি"], 1], ["সুন্দরবনে যারা গোলপাতা সংগ্রহ করে তাদের কী বলা হয়?", ["মৌয়াল", "বাওয়াল", "জেলেরা", "মাঝি"], 1], ["সুন্দরবনে যারা মধু সংগ্রহ করে তাদের কী বলা হয়?", ["বাওয়াল", "মৌয়াল", "চরাঞ্চলবাসী", "রাখাল"], 1], ["পৃথিবীর বৃহত্তম ম্যানগ্রোভ বন কোনটি?", ["রাতারগুল", "সুন্দরবন", "আমাজন", "সুন্দরগড়"], 1], ["বাংলাদেশের একমাত্র সোয়াম্প ফরেস্ট (জলার বন) কোনটি?", ["সুন্দরবন", "রাতারগুল, সিলেট", "লাউয়াছড়া", "হাকালুকি"], 1], ["দুবলার চর কোথায় অবস্থিত?", ["সুন্দরবনের দক্ষিণে", "সুন্দরবনের উত্তরে", "কক্সবাজারের পূর্বে", "সেন্টমার্টিনের পশ্চিমে"], 0], ["বাংলাদেশে মোট জাতীয় উদ্যানের সংখ্যা কয়টি (নোট অনুযায়ী)?", ["১৫টি", "১৬টি", "১৭টি", "১৯টি"], 2], ["বাংলাদেশের ভূ-প্রকৃতিকে কয়টি ভাগে ভাগ করা হয়?", ["২টি", "৩টি", "৪টি", "৫টি"], 1], ["টার্শিয়ারী যুগের পাহাড়সমূহ বাংলাদেশের মোট ভূ-ভাগের কত শতাংশ?", ["৮%", "১২%", "২০%", "৮০%"], 1], ["টার্শিয়ারী অঞ্চলের পাহাড়গুলো কোন পাহাড়ের সমগোত্রীয়?", ["হিমালয়", "আসামের লুসাই ও আরাকান পাহাড়", "নীলগিরি", "সাতপুরা"], 1], ["প্লাইস্টোসিন কালের সোপানসমূহ কত বছর পূর্বে গঠিত হয়?", ["১০,০০০ বছর পূর্বে", "১৫,০০০ বছর পূর্বে", "২৫,০০০ বছর পূর্বে", "৫০,০০০ বছর পূর্বে"], 2], ["প্লাইস্টোসিন কালের সোপানসমূহ দেশের মোট ভূ-ভাগের কত শতাংশ?", ["৮%", "১২%", "২০%", "৮০%"], 0], ["লালমাই পাহাড় কুমিল্লা শহর থেকে কত কিলোমিটার দূরে অবস্থিত এবং এর গড় উচ্চতা কত?", ["৮ কিমি দূরে, উচ্চতা ২১ মিটার", "১০ কিমি দূরে, উচ্চতা ২৫ মিটার", "৫ কিমি দূরে, উচ্চতা ১৮ মিটার", "১২ কিমি দূরে, উচ্চতা ৩০ মিটার"], 0], ["সাম্প্রতিক কালের প্লাবন সমভূমি বাংলাদেশের মোট ভূ-ভাগের কত শতাংশ?", ["৬০%", "৭০%", "৮০%", "৮৫%"], 2]];
+
+    let state={started:false,submitted:false,neg:0.5,studentName:"",studentRoll:"",answers:{},secondsLeft:TOTAL_SECONDS,timeLimit:TOTAL_SECONDS,results:[],mode:"full",questionIndices:null};
+    // mistakeBank[qIdx] = { wrongCount, correctCount, lastWrongOpt, lastSeen }
+    let mistakeBank={};
+    let timerId=null;
+    let highlightAnswers=true;
+    let practiceFeedback={};
+
+    function loadState(){
+      try{
+        const s=JSON.parse(localStorage.getItem("arafat_omr_notes_125_v1")||localStorage.getItem("arafat_omr_notes_125_v0")||"null");
+        if(s&&typeof s==="object")state={...state,...s};
+      }catch{}
+      try{
+        const m=JSON.parse(localStorage.getItem("arafat_omr_mistakes_125_v1")||"{}");
+        if(m&&typeof m==="object")mistakeBank=m;
+      }catch{}
+      document.getElementById("webhookUrl").value=localStorage.getItem("arafat_omr_webhook")||"";
+      document.getElementById("negSelect").value=String(state.neg??0.5);
+      if(state.studentName)document.getElementById("studentName").value=state.studentName;
+      if(state.studentRoll)document.getElementById("studentRoll").value=state.studentRoll;
+      document.getElementById("resumeBtn").classList.toggle("hidden",!(state.started&&!state.submitted));
+      updateMistakeButtons();
+    }
+    function saveState(){
+      localStorage.setItem("arafat_omr_notes_125_v1",JSON.stringify(state));
+      localStorage.setItem("arafat_omr_mistakes_125_v1",JSON.stringify(mistakeBank));
+    }
+    function getActiveIndices(){
+      if(Array.isArray(state.questionIndices)&&state.questionIndices.length>0)return state.questionIndices;
+      return NOTES_ITEMS.map((_,i)=>i);
+    }
+    function getMistakeStats(){
+      const entries=Object.entries(mistakeBank).map(([k,v])=>({idx:Number(k),...v})).filter(x=>x.wrongCount>0);
+      entries.sort((a,b)=>(b.wrongCount-a.wrongCount)||(a.idx-b.idx));
+      const repeatEntries=entries.filter(x=>x.wrongCount>=2);
+      return {entries,repeatEntries};
+    }
+    function updateMistakeButtons(){
+      const {entries,repeatEntries}=getMistakeStats();
+      document.getElementById("revTabBtn").textContent=`ভুল রিভিশন (${toBn(entries.length)})`;
+      document.getElementById("hudRepeat").textContent=`বারেবার ভুল: ${toBn(repeatEntries.length)}`;
+      const hasMistakes=entries.length>0;
+      document.getElementById("startMistakeExamBtn").classList.toggle("hidden",!hasMistakes);
+    }
+
+    function switchTab(id){
+      document.querySelectorAll(".tab-btn").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));
+      ["examTab","revisionTab","readTab","resultTab","sheetTab","setupTab"].forEach(x=>document.getElementById(x).classList.toggle("hidden",x!==id));
+      if(id==="revisionTab")renderRevisionTab();
+      if(id==="readTab")renderReadMode();
+      if(id==="sheetTab")renderSheet();
+    }
+    document.querySelectorAll(".tab-btn").forEach(b=>b.addEventListener("click",()=>switchTab(b.dataset.tab)));
+
+    function updateHud(){
+      const indices=getActiveIndices();
+      const answeredCount=indices.filter(i=>state.answers[i]!==undefined).length;
+      document.getElementById("hudAnswered").textContent=`উত্তর: ${toBn(answeredCount)}/${toBn(indices.length)}`;
+      const sec=Math.max(0,Number(state.secondsLeft)||TOTAL_SECONDS);
+      document.getElementById("hudTimer").textContent=`সময়: ${toBn(String(Math.floor(sec/60)).padStart(2,"0"))}:${toBn(String(sec%60).padStart(2,"0"))}`;
+      updateMistakeButtons();
+    }
+
+    function createFlagBadges(idx){
+      const m=mistakeBank[idx];
+      const box=document.createElement("div");
+      box.className="flag-row";
+      if(!m||!m.wrongCount)return box;
+      if(m.wrongCount>=2){
+        const b=document.createElement("span");
+        b.className="flag-badge badge-repeat";
+        b.textContent=`⚠ বারেবার ভুল (${toBn(m.wrongCount)} বার)`;
+        box.appendChild(b);
+      }else{
+        const b=document.createElement("span");
+        b.className="flag-badge badge-wrong";
+        b.textContent=`ভুল হয়েছে (${toBn(m.wrongCount)} বার)`;
+        box.appendChild(b);
+      }
+      if(m.correctCount>0){
+        const ok=document.createElement("span");
+        ok.className="flag-badge badge-ok";
+        ok.textContent=`সঠিক: ${toBn(m.correctCount)}`;
+        box.appendChild(ok);
+      }
+      return box;
+    }
+
+    function buildQuestionsHtml(forReview=false, customIndices=null){
+      const labels=["ক","খ","গ","ঘ"];
+      const indices=customIndices||getActiveIndices();
+      const wrap=document.createElement("div");
+      indices.forEach((idx,pos)=>{
+        const [qText,opts,correctIdx]=NOTES_ITEMS[idx];
+        const m=mistakeBank[idx];
+        const lockedIdx=state.answers[idx],isLocked=lockedIdx!==undefined;
+        const card=document.createElement("div");
+        card.className="q-card";
+        if(m&&m.wrongCount>=2)card.classList.add("repeat-alert");
+        else if(m&&m.wrongCount===1)card.classList.add("weak-alert");
+
+        const head=document.createElement("div");
+        head.className="q-head";
+        const title=document.createElement("p");
+        title.className="q-title";
+        title.textContent=`${toBn(pos+1)}. ${qText} (মূল নং #${toBn(idx+1)})`;
+        head.appendChild(title);
+        head.appendChild(createFlagBadges(idx));
+        card.appendChild(head);
+
+        const optsDiv=document.createElement("div");optsDiv.className="opts";
+        opts.forEach((optText,oIdx)=>{
+          const btn=document.createElement("button");btn.type="button";btn.className="opt-btn";
+          if(isLocked||forReview){btn.disabled=true;btn.classList.add("locked");if(oIdx===lockedIdx)btn.classList.add("selected");}
+          if(state.submitted||forReview){if(oIdx===correctIdx)btn.classList.add("correct");if(isLocked&&oIdx===lockedIdx&&oIdx!==correctIdx)btn.classList.add("wrong");}
+          btn.innerHTML=`<strong>${labels[oIdx]}.</strong> ${optText}`;
+          if(!forReview)btn.addEventListener("click",()=>{
+            if(state.answers[idx]!==undefined||state.submitted)return;
+            state.answers[idx]=oIdx;saveState();renderQuestions();updateHud();
+          });
+          optsDiv.appendChild(btn);
+        });
+        card.appendChild(optsDiv);
+        if(forReview||state.submitted){
+          const meta=document.createElement("div");meta.className="review-meta";
+          const given=isLocked?`${labels[lockedIdx]}. ${opts[lockedIdx]}`:"উত্তর দেওয়া হয়নি";
+          meta.textContent=`আপনার উত্তর: ${given}  |  সঠিক উত্তর: ${labels[correctIdx]}. ${opts[correctIdx]}`;
+          card.appendChild(meta);
+        }
+        wrap.appendChild(card);
+      });
+      return wrap;
+    }
+
+    function renderQuestions(){const c=document.getElementById("questionsContainer");c.innerHTML="";c.appendChild(buildQuestionsHtml(false));}
+
+    function startTimer(){
+      clearInterval(timerId);
+      timerId=setInterval(()=>{
+        if(state.submitted)return clearInterval(timerId);
+        state.secondsLeft=Math.max(0,(Number(state.secondsLeft)||TOTAL_SECONDS)-1);updateHud();
+        if(state.secondsLeft===0)submitExam();
+      },1000);
+    }
+
+    function openQuizScreen(){
+      document.getElementById("entryBox").classList.add("hidden");
+      document.getElementById("quizBox").classList.remove("hidden");
+      const count=getActiveIndices().length;
+      const modeLabel=state.mode==="mistake" ? `ভুল রিভিশন মিনি-টেস্ট (${toBn(count)} MCQ)` : `বাংলাদেশ বিষয়াবলী (${toBn(count)} MCQ)`;
+      document.getElementById("activeStudentInfo").textContent=`${state.studentName} (রোল: ${state.studentRoll}) — ${modeLabel}`;
+      renderQuestions();updateHud();startTimer();
+    }
+
+    async function submitExam(){
+      if(state.submitted)return;state.submitted=true;clearInterval(timerId);
+      const indices=getActiveIndices();
+      let correct=0,wrong=0,skipped=0;
+      const nowStr=new Date().toLocaleDateString("bn-BD");
+      indices.forEach((idx)=>{
+        const [, ,cIdx]=NOTES_ITEMS[idx];
+        const a=state.answers[idx];
+        if(!mistakeBank[idx])mistakeBank[idx]={wrongCount:0,correctCount:0,lastWrongOpt:null,lastSeen:nowStr};
+        if(a===undefined){skipped++;}
+        else if(a===cIdx){
+          correct++;
+          mistakeBank[idx].correctCount=(mistakeBank[idx].correctCount||0)+1;
+          mistakeBank[idx].lastSeen=nowStr;
+        }else{
+          wrong++;
+          mistakeBank[idx].wrongCount=(mistakeBank[idx].wrongCount||0)+1;
+          mistakeBank[idx].lastWrongOpt=a;
+          mistakeBank[idx].lastSeen=nowStr;
+        }
+      });
+      const totalQ=indices.length;
+      const score=Math.max(0,correct-wrong*(Number(state.neg)||0));
+      const timeLimit=Number(state.timeLimit)||TOTAL_SECONDS;
+      const elapsed=Math.max(1,timeLimit-(Number(state.secondsLeft)||timeLimit));
+      const timeLabel=formatMinSec(elapsed);
+      const setTitle=state.mode==="mistake" ? `ভুল মিনি-টেস্ট (${toBn(totalQ)} MCQ)` : `বাংলাদেশ বিষয়াবলী (${toBn(totalQ)} MCQ)`;
+      const row={name:state.studentName||"অজ্ঞাত",roll:state.studentRoll||"-",setTitle,score:score.toFixed(2),total:totalQ,correct,wrong,skipped,timeTaken:timeLabel,creator:"মো: আরাফাত",wrongIndices:indices.filter(i=>state.answers[i]!==undefined&&state.answers[i]!==NOTES_ITEMS[i][2])};
+      state.results.unshift(row);saveState();
+      const wh=(localStorage.getItem("arafat_omr_webhook")||"").trim();
+      if(wh){try{await fetch(wh,{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/json"},body:JSON.stringify(row)});}catch{}}
+      document.getElementById("resultSummary").innerHTML=`<div class="stats-grid"><div class="stat-box stat-score">স্কোর: ${toBn(row.score)} / ${toBn(totalQ)}</div><div class="stat-box stat-ok">সঠিক: ${toBn(correct)}</div><div class="stat-box stat-bad">ভুল: ${toBn(wrong)}</div><div class="stat-box stat-skip">স্কিপ: ${toBn(skipped)}</div><div class="stat-box stat-time">নেওয়া সময়: ${timeLabel}</div></div>`;
+      const rEl=document.getElementById("reviewContainer");rEl.innerHTML="";rEl.appendChild(buildQuestionsHtml(true,indices));
+      renderSheet();updateMistakeButtons();document.getElementById("resumeBtn").classList.add("hidden");switchTab("resultTab");
+    }
+
+    function renderRevisionTab(){
+      const {entries,repeatEntries}=getMistakeStats();
+      const filter=document.getElementById("revFilterSelect").value;
+      const list=filter==="repeat" ? repeatEntries : filter==="once" ? entries.filter(x=>x.wrongCount===1) : entries;
+
+      document.getElementById("revSummary").innerHTML=`
+        <div class="rev-box danger"><strong>${toBn(repeatEntries.length)}</strong><span>বারেবার ভুল (২+ বার)</span></div>
+        <div class="rev-box warn"><strong>${toBn(entries.length)}</strong><span>মোট ভুল হওয়া প্রশ্ন</span></div>
+        <div class="rev-box"><strong>${toBn(state.results.length)}</strong><span>মোট পরীক্ষা দেওয়া হয়েছে</span></div>
+      `;
+
+      const container=document.getElementById("revisionContainer");
+      container.innerHTML="";
+      if(list.length===0){
+        container.innerHTML=`<div class="review-meta">এই ফিল্টারে কোনো ভুল প্রশ্ন নেই। পরীক্ষা দিলে ভুলগুলো এখানে স্বয়ংক্রিয়ভাবে জমা হবে।</div>`;
+        return;
+      }
+
+      const labels=["ক","খ","গ","ঘ"];
+      list.forEach((item)=>{
+        const [qText,opts,correctIdx]=NOTES_ITEMS[item.idx];
+        const isRepeat=item.wrongCount>=2;
+        const card=document.createElement("div");
+        card.className="rev-card"+(isRepeat?" repeat":"");
+
+        const head=document.createElement("div");
+        head.className="q-head";
+        const title=document.createElement("p");
+        title.className="q-title";
+        title.textContent=`#${toBn(item.idx+1)}. ${qText}`;
+        head.appendChild(title);
+        head.appendChild(createFlagBadges(item.idx));
+        card.appendChild(head);
+
+        const optsDiv=document.createElement("div");
+        optsDiv.className="rev-practice-opts";
+        opts.forEach((optText,oIdx)=>{
+          const btn=document.createElement("button");
+          btn.type="button";
+          btn.className="opt-btn";
+          btn.innerHTML=`<strong>${labels[oIdx]}.</strong> ${optText}`;
+          btn.addEventListener("click",()=>{
+            const ok=(oIdx===correctIdx);
+            practiceFeedback[item.idx]={ok,chosen:oIdx};
+            if(ok){
+              mistakeBank[item.idx].correctCount=(mistakeBank[item.idx].correctCount||0)+1;
+            }else{
+              mistakeBank[item.idx].wrongCount=(mistakeBank[item.idx].wrongCount||0)+1;
+              mistakeBank[item.idx].lastWrongOpt=oIdx;
+            }
+            saveState();
+            updateMistakeButtons();
+            renderRevisionTab();
+          });
+          optsDiv.appendChild(btn);
+        });
+        card.appendChild(optsDiv);
+
+        const fb=practiceFeedback[item.idx];
+        const fbDiv=document.createElement("div");
+        fbDiv.className="rev-feedback "+(fb ? (fb.ok?"ok":"bad") : "");
+        if(fb){
+          fbDiv.textContent=fb.ok
+            ? `✓ দারুণ! সঠিক উত্তর: ${labels[correctIdx]}. ${opts[correctIdx]}`
+            : `✕ আবার ভুল! আপনার উত্তর: ${labels[fb.chosen]}. ${opts[fb.chosen]} — সঠিক উত্তর: ${labels[correctIdx]}. ${opts[correctIdx]}`;
+        }else{
+          const lastW = item.lastWrongOpt!==null && item.lastWrongOpt!==undefined ? `${labels[item.lastWrongOpt]}. ${opts[item.lastWrongOpt]}` : "নেই";
+          fbDiv.className="review-meta";
+          fbDiv.textContent=`সর্বশেষ ভুল অপশন: ${lastW}  |  সঠিক উত্তর: ${labels[correctIdx]}. ${opts[correctIdx]}  |  সর্বশেষ তারিখ: ${item.lastSeen||"-"}`;
+        }
+        card.appendChild(fbDiv);
+
+        const act=document.createElement("div");
+        act.style.marginTop="8px";
+        const rmBtn=document.createElement("button");
+        rmBtn.type="button";
+        rmBtn.className="btn btn-outline btn-sm";
+        rmBtn.textContent="ভুল তালিকা থেকে সরান";
+        rmBtn.addEventListener("click",()=>{
+          delete mistakeBank[item.idx];
+          delete practiceFeedback[item.idx];
+          saveState();
+          updateMistakeButtons();
+          renderRevisionTab();
+        });
+        act.appendChild(rmBtn);
+        card.appendChild(act);
+
+        container.appendChild(card);
+      });
+    }
+
+    function renderReadMode(){
+      const q=(document.getElementById("readSearch").value||"").trim().toLowerCase();
+      const filter=document.getElementById("readFilterSelect").value;
+      const labels=["ক","খ","গ","ঘ"];
+      const container=document.getElementById("readContainer");
+      container.innerHTML="";
+      let shown=0;
+      NOTES_ITEMS.forEach(([qText,opts,correctIdx],idx)=>{
+        const m=mistakeBank[idx];
+        if(filter==="repeat" && (!m || m.wrongCount<2))return;
+        if(filter==="wrong" && (!m || m.wrongCount<1))return;
+        const hay=`${idx+1} ${qText} ${opts.join(" ")}`.toLowerCase();
+        if(q && !hay.includes(q))return;
+        shown++;
+        const item=document.createElement("div");
+        item.className="read-item"+(m&&m.wrongCount>=2?" repeat-alert":"");
+        const head=document.createElement("div");
+        head.className="q-head";
+        const qDiv=document.createElement("div");
+        qDiv.className="read-q";
+        qDiv.textContent=`${toBn(idx+1)}. ${qText}`;
+        head.appendChild(qDiv);
+        head.appendChild(createFlagBadges(idx));
+        item.appendChild(head);
+
+        const optsDiv=document.createElement("div");
+        optsDiv.className="read-opts";
+        opts.forEach((optText,oIdx)=>{
+          const oDiv=document.createElement("div");
+          oDiv.className="read-opt"+(highlightAnswers && oIdx===correctIdx ? " is-ans" : "");
+          oDiv.innerHTML=`<strong>${labels[oIdx]}.</strong> ${optText}`;
+          optsDiv.appendChild(oDiv);
+        });
+        item.appendChild(optsDiv);
+
+        if(highlightAnswers){
+          const badge=document.createElement("div");
+          badge.className="read-ans-badge";
+          badge.textContent=`সঠিক উত্তর: ${labels[correctIdx]}. ${opts[correctIdx]}`;
+          item.appendChild(badge);
+        }
+        container.appendChild(item);
+      });
+      document.getElementById("readCountLabel").textContent=`দেখানো হচ্ছে: ${toBn(shown)} / ${toBn(NOTES_ITEMS.length)}টি প্রশ্ন`;
+    }
+
+    function renderSheet(){
+      const tbody=document.getElementById("sheetBody");tbody.innerHTML="";
+      (state.results||[]).forEach((r,i)=>{
+        const tr=document.createElement("tr");
+        tr.innerHTML=`<td>${toBn(i+1)}</td><td>${r.name}</td><td>${r.roll}</td><td>${r.setTitle}</td><td><strong>${toBn(r.score)}</strong></td><td>${toBn(r.correct)}</td><td>${toBn(r.wrong)}</td><td>${toBn(r.skipped)}</td><td>${r.timeTaken}</td>`;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function startMistakeMiniTest(specificIndices=null){
+      const {entries}=getMistakeStats();
+      const indices=specificIndices && specificIndices.length ? specificIndices : entries.map(x=>x.idx);
+      if(!indices.length){alert("রিভিশন করার মতো কোনো ভুল প্রশ্ন নেই।");return;}
+      state.studentName=document.getElementById("studentName").value.trim()||state.studentName||"শিক্ষার্থী";
+      state.studentRoll=document.getElementById("studentRoll").value.trim()||state.studentRoll||"-";
+      state.neg=parseFloat(document.getElementById("negSelect").value)||0;
+      state.mode="mistake";
+      state.questionIndices=indices;
+      state.started=true;state.submitted=false;state.answers={};
+      state.timeLimit=Math.max(300,indices.length*45);
+      state.secondsLeft=state.timeLimit;
+      saveState();
+      switchTab("examTab");
+      openQuizScreen();
+    }
+
+    document.getElementById("readSearch").addEventListener("input",renderReadMode);
+    document.getElementById("readFilterSelect").addEventListener("change",renderReadMode);
+    document.getElementById("revFilterSelect").addEventListener("change",renderRevisionTab);
+    document.getElementById("revMiniTestBtn").addEventListener("click",()=>startMistakeMiniTest());
+    document.getElementById("startMistakeExamBtn").addEventListener("click",()=>startMistakeMiniTest());
+    document.getElementById("resultMistakeTestBtn").addEventListener("click",()=>{
+      const latest=state.results[0];
+      startMistakeMiniTest(latest && latest.wrongIndices ? latest.wrongIndices : null);
+    });
+    document.getElementById("clearMistakesBtn").addEventListener("click",()=>{
+      if(!confirm("সব ভুল হিস্ট্রি ও বারেবার ভুলের রেকর্ড মুছে ফেলবেন?"))return;
+      mistakeBank={};practiceFeedback={};saveState();updateMistakeButtons();renderRevisionTab();
+    });
+    document.getElementById("toggleAnsHighlightBtn").addEventListener("click",(e)=>{
+      highlightAnswers=!highlightAnswers;
+      e.target.textContent=`উত্তর হাইলাইট: ${highlightAnswers?"চালু":"বন্ধ"}`;
+      renderReadMode();
+    });
+    document.getElementById("startBtn").addEventListener("click",()=>{
+      state.studentName=document.getElementById("studentName").value.trim()||"শিক্ষার্থী";
+      state.studentRoll=document.getElementById("studentRoll").value.trim()||"-";
+      state.neg=parseFloat(document.getElementById("negSelect").value)||0;
+      state.mode="full";state.questionIndices=null;
+      state.started=true;state.submitted=false;state.answers={};      state.timeLimit=TOTAL_SECONDS;
+      state.secondsLeft=TOTAL_SECONDS;
+      saveState();openQuizScreen();
+    });
+    document.getElementById("resumeBtn").addEventListener("click",openQuizScreen);
+    document.getElementById("changeSetBtn").addEventListener("click",()=>{clearInterval(timerId);document.getElementById("quizBox").classList.add("hidden");document.getElementById("entryBox").classList.remove("hidden");});
+    document.getElementById("submitBtn").addEventListener("click",submitExam);
+    document.getElementById("submitBtnBottom").addEventListener("click",submitExam);
+    document.getElementById("saveWebhookBtn").addEventListener("click",()=>{localStorage.setItem("arafat_omr_webhook",document.getElementById("webhookUrl").value.trim());alert("URL সেভ হয়েছে।");});
+    document.getElementById("resetLocalBtn").addEventListener("click",()=>{localStorage.removeItem("arafat_omr_notes_125_v1");localStorage.removeItem("arafat_omr_mistakes_125_v1");location.reload();});
+    document.getElementById("exportCsvBtn").addEventListener("click",()=>{
+      const headers=["Creator","Name","Roll","Set","Score","Total","Correct","Wrong","Skipped","TimeTaken"];
+      const lines=[headers.join(",")];
+      (state.results||[]).forEach(r=>lines.push([r.creator,r.name,r.roll,r.setTitle,r.score,r.total,r.correct,r.wrong,r.skipped,r.timeTaken].map(v=>`"${String(v).replace(/"/g,'""')}"`).join(",")));
+      const blob=new Blob(["﻿"+lines.join("\n")],{type:"text/csv;charset=utf-8;"});
+      const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="arafat_omr_125_results.csv";a.click();
+    });
+    loadState();updateHud();renderSheet();
+  </script>
+</body>
+</html>
